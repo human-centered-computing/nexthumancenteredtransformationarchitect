@@ -1,6 +1,6 @@
 # Next Human-Centered Transformation Architect
 
-[English](README.md) · [Türkçe](README.tr.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 ## İnsan Merkezli Dönüşüm Mimarı nedir?
 
@@ -31,4 +31,4 @@ Her sabit proje/modül kimliği için tek kök klasör kullanılır. Yalnızca y
 
 [HCC mühendislik standartları](https://github.com/human-centered-computing/.github/blob/main/ENGINEERING-STANDARDS.md) · [Yapay zekâ yönetişimi](https://github.com/human-centered-computing/.github/blob/main/AI-GOVERNANCE.md) · [Güvenlik politikası](https://github.com/human-centered-computing/.github/blob/main/SECURITY.md).
 
-İngilizce esas, Türkçe eşdeğer sürümdür. Depo gizlidir; yayın ve lisanslama uygun inceleme gerektirir. Yazılım yayını veya lisans hakkı verildiği anlamına gelmez.
+İngilizce esas; Türkçe, Almanca ve Arapça README sürümleri sunulur. Depo gizlidir; yayın ve lisanslama uygun inceleme gerektirir. Yazılım yayını veya lisans hakkı verildiği anlamına gelmez.
