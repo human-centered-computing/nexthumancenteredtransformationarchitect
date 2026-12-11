@@ -1,8 +1,8 @@
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 # Next Human-Centered Transformation Architect
 
 > Übersetzungsstatus: KI-unterstützter Entwurf, menschliche Sprachprüfung ausstehend.
-
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 ## Was ist dieser Arbeitsbereich?
 Eigenständiger HCC-Facharbeitsbereich innerhalb von NextLife und maßgeblicher Arbeitsbereich der NextDeveloper-Rolle **Human-Centered Transformation Architect (HCTA)**. Er versteht Menschen, Gemeinschaften und Institutionen, ermittelt grundlegende Bedürfnisse, entwickelt sinnvolle Transformationsalternativen und messbare Ziele für menschlichen Nutzen. Technologie ist Mittel, nicht Zweck; gegebenenfalls bleiben nichtdigitale Lösungen oder Nichtveränderung möglich.
