@@ -1,6 +1,6 @@
-# Next Human-Centered Transformation Architect
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+# Next Human-Centered Transformation Architect
 
 ## What is Next Human-Centered Transformation Architect?
 
@@ -31,4 +31,4 @@ Use one stable top-level directory per canonical project/module ID. Create the f
 
 [HCC engineering standards](https://github.com/human-centered-computing/.github/blob/main/ENGINEERING-STANDARDS.md) · [AI governance](https://github.com/human-centered-computing/.github/blob/main/AI-GOVERNANCE.md) · [Security policy](https://github.com/human-centered-computing/.github/blob/main/SECURITY.md).
 
-English is canonical; Turkish, German and Arabic localized README files are provided. The repository is private; publication and licensing require appropriate review. No software release or license grant is implied.
+English is canonical; translations are available in seven other languages. The repository is private; publication and licensing require appropriate review. No software release or license grant is implied.

@@ -1,6 +1,6 @@
-# Next Human-Centered Transformation Architect
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+# Next Human-Centered Transformation Architect
 
 ## İnsan Merkezli Dönüşüm Mimarı nedir?
 

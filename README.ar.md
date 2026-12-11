@@ -1,8 +1,8 @@
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 # Next Human-Centered Transformation Architect
 
 > حالة الترجمة: مسودة بمساعدة الذكاء الاصطناعي، بانتظار مراجعة لغوية بشرية.
-
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 ## ما هذه المساحة؟
 مساحة تخصصية مستقلة لمنظومة HCC داخل NextLife، والمرجع الأساسي لدور **مهندس التحول المتمحور حول الإنسان (HCTA)** في NextDeveloper. تهدف إلى فهم الناس والمجتمعات والمؤسسات وتحديد الاحتياجات الجذرية وصياغة بدائل تحول ذات معنى ونتائج قابلة للقياس للمنفعة البشرية. التقنية وسيلة لا غاية؛ تظل الخيارات غير الرقمية أو عدم التغيير متاحة عند ملاءمتها.
